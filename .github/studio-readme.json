@@ -1,0 +1,16 @@
+{
+  "title": "emacs.d",
+  "description": "Emacs配置文件",
+  "navigation": {
+    "项目介绍": "#overview",
+    "许可": "#license",
+    "问题反馈": "https://github.com/phenix3443/emacs.d/issues"
+  },
+  "badges": [
+    {
+      "label": "License",
+      "url": "https://github.com/phenix3443/emacs.d/blob/master/LICENSE",
+      "image": "https://img.shields.io/github/license/phenix3443/emacs.d"
+    }
+  ]
+}
